@@ -17,6 +17,9 @@ else:
 
     else:
         print("Available")
+        
+        msg = f"Thank you for choosing us, {username}! As a bonus, you will have 6% cashback for future purchases."
+        print(msg)
 
 
 
